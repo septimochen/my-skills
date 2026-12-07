@@ -5,6 +5,7 @@
 !/pyproject.toml
 !/uv.lock
 !/git-commit/
+!/first-principles-tutor/
 !/leetcode-recommendation/
 !/tests/
 
