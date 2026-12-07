@@ -1,11 +1,13 @@
 SKILLS_DIR ?= $(HOME)/.agents/skills
-SKILL_DIR := $(SKILLS_DIR)/leetcode-recommendation
+SKILLS := $(patsubst %/SKILL.md,%,$(wildcard */SKILL.md))
 
 .PHONY: check format test lint install
 
 install:
-	mkdir -p "$(SKILL_DIR)"
-	cp -R leetcode-recommendation/. "$(SKILL_DIR)/"
+	@set -e; for skill in $(SKILLS); do \
+		mkdir -p "$(SKILLS_DIR)/$$skill"; \
+		cp -R "$$skill/." "$(SKILLS_DIR)/$$skill/"; \
+	done
 
 check: lint test
 	uv run ty check .
