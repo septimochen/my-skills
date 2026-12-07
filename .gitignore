@@ -4,6 +4,7 @@
 !/Makefile
 !/pyproject.toml
 !/uv.lock
+!/git-commit/
 !/leetcode-recommendation/
 !/tests/
 
