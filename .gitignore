@@ -2,10 +2,13 @@
 /*
 !/.gitignore
 !/Makefile
+!/README.md
 !/pyproject.toml
 !/uv.lock
 !/git-commit/
 !/first-principles-tutor/
+!/architecture-reviewer/
+!/math-to-code/
 !/leetcode-recommendation/
 !/tests/
 
